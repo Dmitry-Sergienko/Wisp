@@ -21,3 +21,4 @@ Built with HTML, CSS, and JavaScript, using the Canvas API for the interactive v
 - [Instagram](https://www.instagram.com/dmitry_sergienko_/)
 - [Telegram](https://t.me/DmitrylSergienko)
 - [GitHub](https://github.com/Dmitry-Sergienko)
+- [Email](mailto:Dmitry.Sergienko@proton.me)
